@@ -5,4 +5,4 @@ Official public binary releases of Kura.
 ## Release channels
 
 - Stable: not published yet
-- Release candidate: [v1.0.0-rc.1](https://github.com/28-BYTES-LATER/kura/releases/tag/v1.0.0-rc.1)
+- Release candidate: [v1.0.0-rc.2](https://github.com/28-BYTES-LATER/kura/releases/tag/v1.0.0-rc.2)
